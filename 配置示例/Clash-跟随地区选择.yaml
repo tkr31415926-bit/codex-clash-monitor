@@ -1,0 +1,14 @@
+# 请先将 PROXY 替换为实际策略组名称
+# Profile Enhancement Rules Template for Clash Verge
+
+prepend:
+- PROCESS-NAME,codex.exe,PROXY
+- PROCESS-NAME,ChatGPT.exe,PROXY
+- DOMAIN-SUFFIX,chatgpt.com,PROXY
+- DOMAIN-SUFFIX,openai.com,PROXY
+- DOMAIN-SUFFIX,oaistatic.com,PROXY
+- DOMAIN-SUFFIX,oaiusercontent.com,PROXY
+
+append: []
+
+delete: []

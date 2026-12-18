@@ -1,0 +1,14 @@
+*.json
+*.jsonl
+*.tmp
+*.log
+*.lnk
+*.sqlite*
+*.bak
+.env*
+*.toml
+*.png
+__pycache__/
+*.pyc
+.venv/
+文档/历史版本/
